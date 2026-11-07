@@ -2,20 +2,20 @@
 # deep-actuarial-science
 > *A research-paper benchmark toolkit for deep learning in actuarial science: each model reproduces a **named paper's published table** in a Kedro pipeline and reports PASS or FAIL.*
 > * *Each reproduction comes with a short **lesson** (Marp slides with LaTeX, also on the [wiki](https://github.com/actuarialsociety/deep-actuarial-science/wiki)), a **Colab notebook** (GPU runtime) and **MLflow** tracking.*
-> * *Public data at switchable scale: 678k French motor policies, Swiss HMD mortality, US Schedule P triangles with realised outcomes. See [[Open Actuarial Data|Open Actuarial Data]].*
+> * *Public data at switchable scale: 678k French motor policies, Swiss HMD mortality, US Schedule P triangles with realised outcomes. See [Open Actuarial Data](Open-Actuarial-Data).*
 > * *New to Python, VS Code or Git? Start with [ds-training](https://github.com/actuarialsociety/ds-training).*
 
 ## Benchmarks: paper → table → reproduction
 
 | Lesson | Model | Reproduces (paper, table) | Notebook |
 | --- | --- | --- | --- |
-| [[00 · Quickstart|00 Quickstart]] | Pipelines, configs, reconciliation | All of the below | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/actuarialsociety/deep-actuarial-science/blob/main/notebooks/00_quickstart.ipynb) |
-| [[01 · Baselines: GLM and GBM|01 Baselines - GLM and GBM]] | Poisson GLM1, GLM3; LightGBM | Wüthrich & Merz (2023), Tables 5.3, 5.5 (GBM: none published) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/actuarialsociety/deep-actuarial-science/blob/main/notebooks/01_glm_gbm_baselines.ipynb) |
-| [[02 · Neural networks and embeddings|02 Neural Networks - FNN and Embeddings]] | FNN with entity embeddings | Brauer (2024), Table 2 (f), 15 seeds | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/actuarialsociety/deep-actuarial-science/blob/main/notebooks/02_fnn_embeddings.ipynb) |
-| [[03 · CANN|03 CANN]] | GLM3 nested in a network | Brauer (2024), Table 2 (g), 15 seeds | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/actuarialsociety/deep-actuarial-science/blob/main/notebooks/03_cann.ipynb) |
-| [[04 · LocalGLMnet|04 LocalGLMnet]] | Interpretable network, variable selection | Richman & Wüthrich (2023), Table 2 (c) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/actuarialsociety/deep-actuarial-science/blob/main/notebooks/04_localglmnet.ipynb) |
-| [[05 · Mortality: Lee–Carter to deep learning|05 Mortality - Lee-Carter to Deep Learning]] | Lee–Carter, CNNs, LSTM, Transformer | Richman, Scognamiglio & Wüthrich (2026), *AI Tools for Actuaries* Ch. 8, pp. 50, 56 | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/actuarialsociety/deep-actuarial-science/blob/main/notebooks/05_mortality.ipynb) |
-| [[06 · Reserving: chain-ladder to neural ODP|06 Reserving - Chain-Ladder to Neural ODP]] | Chain-ladder, neural ODP (CANN) | Kuo (2019), Table 1, on Meyers' (2015) companies (neural ODP: none published) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/actuarialsociety/deep-actuarial-science/blob/main/notebooks/06_reserving.ipynb) |
+| [00 · Quickstart](00-Quickstart) | Pipelines, configs, reconciliation | All of the below | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/actuarialsociety/deep-actuarial-science/blob/main/notebooks/00_quickstart.ipynb) |
+| [01 · Baselines: GLM and GBM](01-Baselines---GLM-and-GBM) | Poisson GLM1, GLM3; LightGBM | Wüthrich & Merz (2023), Tables 5.3, 5.5 (GBM: none published) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/actuarialsociety/deep-actuarial-science/blob/main/notebooks/01_glm_gbm_baselines.ipynb) |
+| [02 · Neural networks and embeddings](02-Neural-Networks---FNN-and-Embeddings) | FNN with entity embeddings | Brauer (2024), Table 2 (f), 15 seeds | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/actuarialsociety/deep-actuarial-science/blob/main/notebooks/02_fnn_embeddings.ipynb) |
+| [03 · CANN](03-CANN) | GLM3 nested in a network | Brauer (2024), Table 2 (g), 15 seeds | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/actuarialsociety/deep-actuarial-science/blob/main/notebooks/03_cann.ipynb) |
+| [04 · LocalGLMnet](04-LocalGLMnet) | Interpretable network, variable selection | Richman & Wüthrich (2023), Table 2 (c) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/actuarialsociety/deep-actuarial-science/blob/main/notebooks/04_localglmnet.ipynb) |
+| [05 · Mortality: Lee–Carter to deep learning](05-Mortality---Lee-Carter-to-Deep-Learning) | Lee–Carter, CNNs, LSTM, Transformer | Richman, Scognamiglio & Wüthrich (2026), *AI Tools for Actuaries* Ch. 8, pp. 50, 56 | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/actuarialsociety/deep-actuarial-science/blob/main/notebooks/05_mortality.ipynb) |
+| [06 · Reserving: chain-ladder to neural ODP](06-Reserving---Chain-Ladder-to-Neural-ODP) | Chain-ladder, neural ODP (CANN) | Kuo (2019), Table 1, on Meyers' (2015) companies (neural ODP: none published) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/actuarialsociety/deep-actuarial-science/blob/main/notebooks/06_reserving.ipynb) |
 
 Values, tolerances and full citations: [`conf/base/parameters_benchmarks.yml`](https://github.com/actuarialsociety/deep-actuarial-science/blob/main/conf/base/parameters_benchmarks.yml). Reproduce everything on a free GPU: [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/actuarialsociety/deep-actuarial-science/blob/main/notebooks/reference_run.ipynb)
 
@@ -27,7 +27,7 @@ _Click a panel to open it. Each lesson opens with its own **Core ideas** panels 
 <summary><b>00 · Same question, same score, reproducible answer</b></summary>
 
 Every model predicts expected claims $\mu_i = v_i\thinspace\lambda(\boldsymbol{x}_ i)$ and is scored by out-of-sample Poisson deviance on one fixed test set. Each result is checked against a published number before anything is changed.
-→ [[00 · Quickstart|00 Quickstart]]
+→ [00 · Quickstart](00-Quickstart)
 
 </details>
 
@@ -35,7 +35,7 @@ Every model predicts expected claims $\mu_i = v_i\thinspace\lambda(\boldsymbol{x
 <summary><b>01 · Know the baseline you have to beat</b></summary>
 
 A Poisson GLM with log link and exposure offset is interpretable and balanced, but its features are made by hand. A tuned GBM learns thresholds and interactions on its own and sets a high bar.
-→ [[01 · Baselines|01 Baselines - GLM and GBM]]
+→ [01 · Baselines](01-Baselines---GLM-and-GBM)
 
 </details>
 
@@ -43,7 +43,7 @@ A Poisson GLM with log link and exposure offset is interpretable and balanced, b
 <summary><b>02 · Let the network learn the features</b></summary>
 
 A feed-forward network is a GLM on learned features. Entity embeddings handle categories, early stopping regularises, and a bias shift restores the balance property.
-→ [[02 · Neural networks|02 Neural Networks - FNN and Embeddings]]
+→ [02 · Neural networks](02-Neural-Networks---FNN-and-Embeddings)
 
 </details>
 
@@ -51,7 +51,7 @@ A feed-forward network is a GLM on learned features. Entity embeddings handle ca
 <summary><b>03 · Keep the GLM, learn what it misses</b></summary>
 
 The CANN uses the frozen GLM as an offset and a zero-initialised network as a multiplicative correction, so training starts exactly at the GLM.
-→ [[03 · CANN|03 CANN]]
+→ [03 · CANN](03-CANN)
 
 </details>
 
@@ -59,7 +59,7 @@ The CANN uses the frozen GLM as an offset and a zero-initialised network as a mu
 <summary><b>04 · A network that reads like a GLM</b></summary>
 
 LocalGLMnet outputs one coefficient $\beta_j(\boldsymbol{x})$ per covariate and policy. A pure-noise covariate shows which effects are real.
-→ [[04 · LocalGLMnet|04 LocalGLMnet]]
+→ [04 · LocalGLMnet](04-LocalGLMnet)
 
 </details>
 
@@ -67,7 +67,7 @@ LocalGLMnet outputs one coefficient $\beta_j(\boldsymbol{x})$ per covariate and 
 <summary><b>05 · Forecast mortality from the whole age profile</b></summary>
 
 Lee–Carter extends one time index linearly. Networks map the last ten years of all ages to the next year and forecast recursively, so errors compound with horizon.
-→ [[05 · Mortality|05 Mortality - Lee-Carter to Deep Learning]]
+→ [05 · Mortality](05-Mortality---Lee-Carter-to-Deep-Learning)
 
 </details>
 
@@ -75,12 +75,12 @@ Lee–Carter extends one time index linearly. Networks map the last ten years of
 <summary><b>06 · Anchor reserves to the chain-ladder, then back-test</b></summary>
 
 The chain-ladder is an over-dispersed Poisson GLM. A neural correction on top starts at it, and the realised lower triangle shows whether the correction helps.
-→ [[06 · Reserving|06 Reserving - Chain-Ladder to Neural ODP]]
+→ [06 · Reserving](06-Reserving---Chain-Ladder-to-Neural-ODP)
 
 </details>
 
 ## Reference
-- [[Open Actuarial Data|Open Actuarial Data]]: public pricing, reserving and mortality datasets
+- [Open Actuarial Data](Open-Actuarial-Data): public pricing, reserving and mortality datasets
 
 ## Run it
 
