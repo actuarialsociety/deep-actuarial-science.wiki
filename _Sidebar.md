@@ -3,7 +3,7 @@
 
 [[▶ All notebooks in Colab|Notebooks]]
 
-**Lessons**
+**Benchmarks: paper → table → reproduction**
 - [[00 · Quickstart|00 Quickstart]] · [Colab](https://colab.research.google.com/github/actuarialsociety/deep-actuarial-science/blob/main/notebooks/00_quickstart.ipynb)
 - [[01 · Baselines: GLM and GBM|01 Baselines - GLM and GBM]] · [Colab](https://colab.research.google.com/github/actuarialsociety/deep-actuarial-science/blob/main/notebooks/01_glm_gbm_baselines.ipynb)
 - [[02 · Neural networks and embeddings|02 Neural Networks - FNN and Embeddings]] · [Colab](https://colab.research.google.com/github/actuarialsociety/deep-actuarial-science/blob/main/notebooks/02_fnn_embeddings.ipynb)
